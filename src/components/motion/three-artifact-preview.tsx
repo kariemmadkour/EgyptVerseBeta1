@@ -23,9 +23,9 @@ function RotatingArtifact() {
     <mesh ref={meshRef}>
       <icosahedronGeometry args={[1.6, 1]} />
       <meshStandardMaterial
-        color="#c9a24b"
+        color="#D4AF37"
         wireframe
-        emissive="#c9a24b"
+        emissive="#D4AF37"
         emissiveIntensity={0.15}
       />
     </mesh>
@@ -56,7 +56,7 @@ function Particles() {
       <bufferGeometry>
         <bufferAttribute attach="attributes-position" args={[positions, 3]} />
       </bufferGeometry>
-      <pointsMaterial size={0.02} color="#e8d9a8" transparent opacity={0.6} />
+      <pointsMaterial size={0.02} color="#F6E7C8" transparent opacity={0.6} />
     </points>
   );
 }
@@ -76,7 +76,7 @@ export function ThreeArtifactPreview() {
       aria-hidden
     >
       <ambientLight intensity={0.6} />
-      <pointLight position={[5, 5, 5]} intensity={1.2} color="#c9a24b" />
+      <pointLight position={[5, 5, 5]} intensity={1.2} color="#D4AF37" />
       <Suspense fallback={null}>
         <RotatingArtifact />
         <Particles />

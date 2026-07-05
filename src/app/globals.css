@@ -7,7 +7,7 @@
 
 /* ==========================================================================
    DESIGN TOKENS — EgyptVerse Platform
-   Palette inspired by lapis lazuli, papyrus, Nile gold and Egyptian faience.
+   Dark navy + gold palette — one global theme, no light/dark toggle.
    ========================================================================== */
 
 @theme inline {
@@ -55,6 +55,7 @@
   --color-terracotta: var(--terracotta);
   --color-faience: var(--faience);
   --color-basalt: var(--basalt);
+  --color-heading-foreground: var(--heading-foreground);
 
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
@@ -74,56 +75,59 @@
 }
 
 :root {
-  --background: oklch(0.99 0.006 90);
-  --foreground: oklch(0.22 0.02 250);
+  --background: #07111f;
+  --foreground: #c9d3e0;
 
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.22 0.02 250);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.22 0.02 250);
+  --card: #122136;
+  --card-foreground: #c9d3e0;
+  --popover: #122136;
+  --popover-foreground: #c9d3e0;
 
-  --primary: oklch(0.28 0.08 255);
-  --primary-foreground: oklch(0.98 0.01 90);
+  --primary: #d4af37;
+  --primary-foreground: #07111f;
 
-  --secondary: oklch(0.95 0.02 85);
-  --secondary-foreground: oklch(0.28 0.06 255);
+  --secondary: #0f2036;
+  --secondary-foreground: #f6e7c8;
 
-  --muted: oklch(0.96 0.012 85);
-  --muted-foreground: oklch(0.46 0.03 250);
+  --muted: #0b1728;
+  --muted-foreground: #8a97ac;
 
-  --accent: oklch(0.78 0.13 85);
-  --accent-foreground: oklch(0.2 0.04 255);
+  --accent: rgba(212, 175, 55, 0.12);
+  --accent-foreground: #f6e7c8;
 
-  --destructive: oklch(0.55 0.2 27);
-  --border: oklch(0.9 0.015 85);
-  --input: oklch(0.9 0.015 85);
-  --ring: oklch(0.7 0.1 85);
+  --destructive: #e5484d;
+  --border: rgba(212, 175, 55, 0.18);
+  --input: rgba(212, 175, 55, 0.18);
+  --ring: rgba(212, 175, 55, 0.45);
 
-  --chart-1: oklch(0.6 0.12 255);
-  --chart-2: oklch(0.7 0.13 85);
-  --chart-3: oklch(0.55 0.1 30);
-  --chart-4: oklch(0.55 0.09 190);
-  --chart-5: oklch(0.4 0.03 250);
+  --chart-1: #2c4a73;
+  --chart-2: #d4af37;
+  --chart-3: #d97757;
+  --chart-4: #4fb8c4;
+  --chart-5: #8a97ac;
 
   --radius: 0.5rem;
-  --sidebar: oklch(0.97 0.012 85);
-  --sidebar-foreground: oklch(0.22 0.02 250);
-  --sidebar-primary: oklch(0.28 0.08 255);
-  --sidebar-primary-foreground: oklch(0.98 0.01 90);
-  --sidebar-accent: oklch(0.92 0.02 85);
-  --sidebar-accent-foreground: oklch(0.28 0.06 255);
-  --sidebar-border: oklch(0.9 0.015 85);
-  --sidebar-ring: oklch(0.7 0.1 85);
+  --sidebar: #0b1728;
+  --sidebar-foreground: #c9d3e0;
+  --sidebar-primary: #d4af37;
+  --sidebar-primary-foreground: #07111f;
+  --sidebar-accent: #122136;
+  --sidebar-accent-foreground: #f6e7c8;
+  --sidebar-border: rgba(212, 175, 55, 0.18);
+  --sidebar-ring: rgba(212, 175, 55, 0.45);
 
   /* Heritage accents */
-  --lapis: oklch(0.28 0.08 255);
-  --lapis-deep: oklch(0.16 0.06 258);
-  --gold: oklch(0.74 0.13 83);
-  --gold-soft: oklch(0.89 0.05 85);
-  --papyrus: oklch(0.94 0.025 85);
-  --terracotta: oklch(0.55 0.11 35);
-  --faience: oklch(0.58 0.09 195);
-  --basalt: oklch(0.14 0.01 255);
+  --lapis: #2c4a73;
+  --lapis-deep: #0b1728;
+  --gold: #d4af37;
+  --gold-soft: #b8891e;
+  --papyrus: #0b1728;
+  --terracotta: #d97757;
+  --faience: #4fb8c4;
+  --basalt: #030609;
+
+  /* Headings get their own (lighter, warmer) color — see the h1-h6 rule below */
+  --heading-foreground: #f6e7c8;
 
   --font-sans: var(--font-body-latin);
   --font-heading: var(--font-heading-latin);
@@ -132,57 +136,6 @@
 html[dir="rtl"] {
   --font-sans: var(--font-body-arabic);
   --font-heading: var(--font-heading-arabic);
-}
-
-.dark {
-  --background: oklch(0.15 0.015 255);
-  --foreground: oklch(0.96 0.01 85);
-
-  --card: oklch(0.19 0.02 255);
-  --card-foreground: oklch(0.96 0.01 85);
-  --popover: oklch(0.19 0.02 255);
-  --popover-foreground: oklch(0.96 0.01 85);
-
-  --primary: oklch(0.78 0.13 85);
-  --primary-foreground: oklch(0.16 0.03 255);
-
-  --secondary: oklch(0.26 0.02 255);
-  --secondary-foreground: oklch(0.96 0.01 85);
-
-  --muted: oklch(0.24 0.02 255);
-  --muted-foreground: oklch(0.68 0.02 90);
-
-  --accent: oklch(0.3 0.03 255);
-  --accent-foreground: oklch(0.9 0.05 85);
-
-  --destructive: oklch(0.7 0.19 22);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.6 0.1 85);
-
-  --chart-1: oklch(0.65 0.12 255);
-  --chart-2: oklch(0.75 0.13 85);
-  --chart-3: oklch(0.6 0.1 30);
-  --chart-4: oklch(0.6 0.09 190);
-  --chart-5: oklch(0.75 0.02 90);
-
-  --sidebar: oklch(0.17 0.02 255);
-  --sidebar-foreground: oklch(0.96 0.01 85);
-  --sidebar-primary: oklch(0.78 0.13 85);
-  --sidebar-primary-foreground: oklch(0.16 0.03 255);
-  --sidebar-accent: oklch(0.26 0.02 255);
-  --sidebar-accent-foreground: oklch(0.9 0.05 85);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.6 0.1 85);
-
-  --lapis: oklch(0.55 0.1 255);
-  --lapis-deep: oklch(0.75 0.08 258);
-  --gold: oklch(0.78 0.13 85);
-  --gold-soft: oklch(0.4 0.06 85);
-  --papyrus: oklch(0.24 0.02 85);
-  --terracotta: oklch(0.65 0.12 35);
-  --faience: oklch(0.68 0.09 195);
-  --basalt: oklch(0.06 0.005 255);
 }
 
 @layer base {
@@ -197,6 +150,7 @@ html[dir="rtl"] {
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-heading;
+    color: var(--heading-foreground);
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -219,57 +173,58 @@ html[dir="rtl"] {
 }
 
 /* ==========================================================================
-   SECTION DESIGN LANGUAGES — one shared palette/type/motion system (above),
-   three ornamental accents layered on top so each pillar reads as its own
-   "world" by content era: Pharaonic (Explore/Museum), Islamic (Archives &
+   SECTION DESIGN LANGUAGES — one shared dark navy/gold palette (above), with
+   ornamental accent colors layered on top so each pillar still reads as its
+   own "world" by content era: Pharaonic (Explore/Museum), Islamic (Archives &
    manuscript-heavy content), Greco-Roman (Alexandria/Collections/Research).
-   Modern/general sections keep the base lapis identity, no extra motif.
+   Modern/general sections keep the base gold/lapis identity, no extra motif.
+   Surfaces are unified across all themes — only the accent hue differs —
+   so the global palette stays consistent everywhere.
    ========================================================================== */
 [data-section-theme="pharaonic"] {
-  --section-surface: oklch(0.95 0.028 85);
-  --section-surface-strong: oklch(0.91 0.035 83);
+  --section-surface: #0b1728;
+  --section-surface-strong: #122136;
   --section-accent: var(--gold);
-  --section-ink: var(--basalt);
+  --section-ink: var(--heading-foreground);
 }
 
 [data-section-theme="islamic"] {
-  --section-surface: oklch(0.96 0.018 195);
-  --section-surface-strong: oklch(0.9 0.03 195);
+  --section-surface: #0b1728;
+  --section-surface-strong: #122136;
   --section-accent: var(--faience);
-  --section-ink: var(--lapis-deep);
+  --section-ink: var(--heading-foreground);
 }
 
 [data-section-theme="greco-roman"] {
-  --section-surface: oklch(0.96 0.016 55);
-  --section-surface-strong: oklch(0.91 0.03 45);
+  --section-surface: #0b1728;
+  --section-surface-strong: #122136;
   --section-accent: var(--terracotta);
-  --section-ink: var(--basalt);
+  --section-ink: var(--heading-foreground);
 }
 
 [data-section-theme="modern"],
 [data-section-theme="general"] {
-  --section-surface: var(--papyrus);
-  --section-surface-strong: oklch(0.9 0.02 85);
+  --section-surface: #0b1728;
+  --section-surface-strong: #122136;
   --section-accent: var(--lapis);
-  --section-ink: var(--basalt);
+  --section-ink: var(--heading-foreground);
 }
 
 /* Manuscripts — the "melting pot" section spanning all five traditions at
-   once, so its surface leans into the richest, most saturated gold rather
-   than any single tradition's tint. */
+   once, so its accent leans into gold rather than any single tradition's hue. */
 [data-section-theme="manuscripts"] {
-  --section-surface: oklch(0.93 0.035 80);
-  --section-surface-strong: oklch(0.87 0.05 78);
+  --section-surface: #0b1728;
+  --section-surface-strong: #122136;
   --section-accent: var(--gold);
-  --section-ink: var(--basalt);
+  --section-ink: var(--heading-foreground);
 }
 
 .bg-section-surface {
-  background-color: var(--section-surface, var(--papyrus));
+  background-color: var(--section-surface, var(--background));
 }
 
 .bg-section-surface-strong {
-  background-color: var(--section-surface-strong, var(--papyrus));
+  background-color: var(--section-surface-strong, var(--card));
 }
 
 .text-section-accent {
