@@ -108,7 +108,6 @@
     "heroEyebrow": "Autorité générale de la Bibliothèque nationale et des Archives d'Égypte",
     "heroTitle": "Le patrimoine vivant de l'Égypte, numérisé",
     "heroSubtitle": "Une destination unique réunissant la Bibliothèque nationale, les Archives et le Musée — trois millénaires de patrimoine écrit et culturel à portée de main.",
-    "heroImageAlt": "Le masque funéraire en or de Toutânkhamon, Musée égyptien",
     "heroCta": "Commencer l'exploration",
     "heroSecondaryCta": "Voir le film",
     "statsVisitors": "Visiteurs numériques",
@@ -126,11 +125,8 @@
     "ctaBandTitle": "Faites partie de l'histoire",
     "ctaBandText": "Devenez membre pour accéder à la salle de lecture numérique et soutenir nos efforts de préservation.",
     "ctaBandCta": "Voir les formules d'adhésion",
-    "heroModelTitle": "Faites pivoter le masque doré en 3D",
-    "heroModelCredit": "Modèle 3D : amirfiala1 sur Sketchfab, CC BY",
-    "heroModelToggleOpen": "Lire la démo",
-    "heroModelSideLabel": "Scan 3D complet",
-    "heroModelDialogTitle": "Masque doré de Toutânkhamon — Scan 3D complet"
+    "heroVideoUnmute": "Activer le son",
+    "heroVideoMute": "Couper le son"
   },
   "Modules": {
     "library": {

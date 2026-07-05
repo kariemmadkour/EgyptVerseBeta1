@@ -108,7 +108,6 @@
     "heroEyebrow": "الهيئة العامة لدار الكتب والوثائق القومية",
     "heroTitle": "تراث مصر الحي، رقميًا",
     "heroSubtitle": "وجهة واحدة تجمع المكتبة الوطنية والأرشيف والمتحف، لتضع ثلاثة آلاف عام من التراث المكتوب والثقافي في متناول يدك.",
-    "heroImageAlt": "قناع توت عنخ آمون الذهبي الجنائزي، المتحف المصري",
     "heroCta": "ابدأ الاستكشاف",
     "heroSecondaryCta": "شاهد الفيلم التعريفي",
     "statsVisitors": "زائر رقمي",
@@ -126,11 +125,8 @@
     "ctaBandTitle": "كن جزءًا من القصة",
     "ctaBandText": "انضم كعضو لفتح قاعة القراءة الرقمية ودعم جهود الحفظ لدينا.",
     "ctaBandCta": "عرض خطط العضوية",
-    "heroModelTitle": "أدر القناع الذهبي ثلاثي الأبعاد",
-    "heroModelCredit": "نموذج ثلاثي الأبعاد: amirfiala1 عبر Sketchfab، CC BY",
-    "heroModelToggleOpen": "شغّل العرض التجريبي",
-    "heroModelSideLabel": "المسح الكامل 3D",
-    "heroModelDialogTitle": "قناع توت عنخ آمون الذهبي — مسح ثلاثي الأبعاد كامل"
+    "heroVideoUnmute": "تشغيل الصوت",
+    "heroVideoMute": "كتم الصوت"
   },
   "Modules": {
     "library": {

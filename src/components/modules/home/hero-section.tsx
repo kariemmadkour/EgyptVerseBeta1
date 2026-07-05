@@ -1,12 +1,11 @@
 "use client";
 
-import Image from "next/image";
 import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { AnimatedCounter } from "@/components/motion/counter";
 import { Reveal } from "@/components/motion/reveal";
-import { TutankhamunModelViewer } from "@/components/modules/home/tutankhamun-model-viewer";
+import { HeroVideo } from "@/components/modules/home/hero-video";
 import type { Locale } from "@/i18n/routing";
 
 interface HeroStat {
@@ -28,19 +27,10 @@ export function HeroSection() {
 
   return (
     <section className="relative flex min-h-[92vh] items-center overflow-hidden bg-lapis-deep text-white">
-      <Image
-        src="/images/hero/tutankhamun-golden-mask.jpg"
-        alt={t("heroImageAlt")}
-        fill
-        priority
-        sizes="100vw"
-        className="object-cover object-[78%_25%] opacity-30"
-      />
-      <div className="absolute inset-0 bg-gradient-to-r from-lapis-deep via-lapis-deep/85 to-lapis-deep/60" />
-      <div className="absolute inset-0 bg-gradient-to-b from-basalt/50 via-transparent to-basalt" />
+      <HeroVideo />
 
-      <div className="container-heritage relative z-10 grid gap-16 py-32 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
-        <div>
+      <div className="container-heritage relative z-10 py-32">
+        <div className="max-w-3xl">
           <Reveal>
             <p className="text-sm font-semibold uppercase tracking-wider text-gold">
               {t("heroEyebrow")}
@@ -84,10 +74,6 @@ export function HeroSection() {
             ))}
           </Reveal>
         </div>
-
-        <Reveal delay={0.1} className="flex justify-center lg:justify-end">
-          <TutankhamunModelViewer />
-        </Reveal>
       </div>
     </section>
   );

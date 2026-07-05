@@ -108,7 +108,6 @@
     "heroEyebrow": "General Authority of the National Library and Archives of Egypt",
     "heroTitle": "Egypt's Living Heritage, Digitized",
     "heroSubtitle": "A single destination for the National Library, Archives, and Museum — bringing three millennia of written and cultural heritage within reach.",
-    "heroImageAlt": "The golden funerary mask of Tutankhamun, Egyptian Museum",
     "heroCta": "Begin exploring",
     "heroSecondaryCta": "Watch the film",
     "statsVisitors": "Digital visitors",
@@ -126,11 +125,8 @@
     "ctaBandTitle": "Become part of the story",
     "ctaBandText": "Join as a member to unlock the Digital Reading Room and support our preservation work.",
     "ctaBandCta": "View membership plans",
-    "heroModelTitle": "Rotate the golden mask in 3D",
-    "heroModelCredit": "3D model: amirfiala1 on Sketchfab, CC BY",
-    "heroModelToggleOpen": "Play teaser demo",
-    "heroModelSideLabel": "Full 3D scan",
-    "heroModelDialogTitle": "Tutankhamun's Golden Mask — Full 3D Scan"
+    "heroVideoUnmute": "Unmute video",
+    "heroVideoMute": "Mute video"
   },
   "Modules": {
     "library": {
